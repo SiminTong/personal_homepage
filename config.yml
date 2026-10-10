@@ -13,13 +13,17 @@ taxonomies:
 menu:
     main:
         - name: CV
-          url: cv/SiminTong_CV_Oct25.pdf
+          url: cv/SiminTong_CV_Aug2026.pdf
+          weight: 10
         - name: Research
           url: research/
+          weight: 20
         - name: Resources
           url: resources/
+          weight: 39
         - name: News
           url: news/
+          weight: 40
 
 params:
     description: "This website hosts Simin Tong's curriculum vitae, research and contact information."
@@ -38,7 +42,7 @@ params:
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
     MainSections: ["CV","Research","Resources","News"]
-    ShowToc: false
+    ShowToc: true
     disableScrollToTop: true
     TocOpen: true
     ShowWordCount: false
@@ -48,13 +52,14 @@ params:
     profileMode:
           enabled: true
           title: Simin Tong
-          subtitle: "Welcome to my homepage! I am Simin Tong (童思敏), a final-year PhD student at the University of Leicester working with Prof. Richard Alexander on modelling of the cradles of planets. Before moving to Leicester, I completed my Master's in Astronomy at Leiden University and my undergraduate degrees in Physics and Law at Jilin University in China."
+          tagline: "A researcher working on the birthplaces of planets"
+          subtitle: "Welcome to my homepage! I am [Simin Tong](https://translate.google.co.uk/?sl=auto&tl=zh-CN&text=思敏%20童&op=translate) (童思敏, click for pronounciation), a postdoctoral research fellow at the University of Michigan working with [Prof. Ted Bergin](https://lsa.umich.edu/astro/people/core-faculty/ebergin.html). Before moving to Ann Arbor, I did my PhD at the University of Leicester, advised by [Prof. Richard Alexander](https://rdalexander.github.io), with whom I studied the million-year evolution of protoplanetary disks with both modeling and observations. I completed my Master's in Astronomy at Leiden University and my undergraduate degrees in Physics and Law at Jilin University."
           imageUrl: "self_image.jpg"
           imageWidth: 160
           imageHeight: 145
           buttons:
             - name: CV
-              url: cv/SiminTong_CV_Oct25.pdf
+              url: cv/SiminTong_CV_Oct2026
             - name: Research
               url: research/
             - name: Resources
@@ -64,7 +69,11 @@ params:
 
     socialIcons:
         - name: Email
-          url: mailto:st547@leicester.ac.uk,astro.stong@gmail.com
+          url: "mailto:simint@umich.edu?cc=astro.stong@gmail.com"
+        - name: ADS
+          url: "https://ui.adsabs.harvard.edu/public-libraries/UPTkhYIJSniyi4bL1MV7vg"
+        - name: ORCID
+          url: "https://orcid.org/0000-0001-5229-2402"
         - name: GitHub
           url: https://github.com/SiminTong
         - name: Bluesky
@@ -73,6 +82,10 @@ params:
           url: https://x.com/simintong
     assets:
         disableScrollBarStyle: true
+        favicon: "/IMG01.jpeg"
+        favicon16x16: "/IMG01.jpeg"
+        favicon32x32: "/IMG01.jpeg"
+        apple_touch_icon: "/IMG01.jpeg"
     cover:
         hiddenInList: false
         hiddenInSingle: true
@@ -89,6 +102,7 @@ markup:
         guessSyntax: true
         style: autumn 
     tableOfContents:
-        endLevel: 2
-        ordered: false
         startLevel: 2
+        endLevel: 4
+        ordered: false
+        
